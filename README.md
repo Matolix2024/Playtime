@@ -29,7 +29,11 @@ that you can edit in the `root/plugins/Playtime/config.yml`.
 ```yaml
 # Config of Playtime Plugin by Matolix2024
 # Licensed under the MIT license
+# Copyright (c) 2026 Matolix2024
 
+# Legacy Color/Chat format is no longer supported in versions after 0.1.3x
+# Only MiniMessage format supported
+# For more information about MiniMessage format check the Adventure API documentation
 gui-settings:
   size: 27
   title: "<green><bold>Playtime"
@@ -37,7 +41,7 @@ gui-settings:
 player-settings:
   displayname: "{rank} <yellow>{player}"
   lore:
-    - "<gray>Spielzeit: <green>{time}"
+    - "<gray>Playtime: <green>{time}"
   playerhead: true
 
 format:
@@ -48,3 +52,8 @@ messages:
 ```
 
 </details>
+
+#### License
+> [!IMPORTANT]
+> Licensed under the [MIT License](LICENSE)
+
