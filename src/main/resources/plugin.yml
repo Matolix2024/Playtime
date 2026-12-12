@@ -1,0 +1,16 @@
+name: playtime
+description: '${description}'
+version: '${version}'
+
+main: de.matolix.playtime.Main
+api-version: '26.3'
+load: POSTWORLD
+
+authors: [ Matolix2024 ]
+
+commands:
+  playtime:
+    description: Opens the Playtime GUI
+    usage: /playtime
+
+softdepend: [LuckPerms]
