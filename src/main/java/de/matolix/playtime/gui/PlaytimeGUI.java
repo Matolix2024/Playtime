@@ -29,8 +29,6 @@ public class PlaytimeGUI {
 
         Inventory inv = Bukkit.createInventory(player, size, MiniMessage.miniMessage().deserialize(title));
 
-        int playercount = null;
-
         List<OfflinePlayer> players = new ArrayList<>();
         for (OfflinePlayer target : Bukkit.getOfflinePlayers()) {
             if (target.getName() != null) {
@@ -87,8 +85,6 @@ public class PlaytimeGUI {
 
             item.setItemMeta(meta);
             inv.addItem(item);
-
-            playercount++;
         }
 
         player.openInventory(inv);
